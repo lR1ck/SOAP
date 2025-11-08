@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:tem="http://soap.com/temperatura/temperature">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <tem:getTemperatureRequest>
+         <tem:value>100</tem:value>
+         <tem:conversionType>CtoF</tem:conversionType>
+      </tem:getTemperatureRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
